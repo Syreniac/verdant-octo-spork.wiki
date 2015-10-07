@@ -13,6 +13,8 @@ Questionnaire to be handed out at the end, at which point children can also ask 
 
 Not yet formatted as a table (don't have time to figure out GitHub table formatting right now), but here are the contents. See the real .docx at Jamie's OneDrive: http://1drv.ms/1Q7rRH9
 
+Which of these features do you think is most important, or most valuable to your experience when playing games? Please rank from 1st to 12th (with 1st being the most important/valuable).
+
 Feature | Ranking
 
 Co-operating with other players
@@ -41,5 +43,7 @@ Innovative game mechanic
 
 
 ======
+
+Please circle one, or several types of games that you most enjoy, or provide further information as a comment.
 
 Strategy, RPG, Action, Adventure, Puzzle, Shooter, Platformer, Sim, Moba, Other _____
