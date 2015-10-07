@@ -24,8 +24,9 @@ Replay value
 
 Level-up system
 
-Innovative game mechanic 
+Innovative game mechanic
 
- 
+
+======
 
 Strategy, RPG, Action, Adventure, Puzzle, Shooter, Platformer, Sim, Moba, Other _____
