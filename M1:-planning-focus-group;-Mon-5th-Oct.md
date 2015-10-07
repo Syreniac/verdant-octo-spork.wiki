@@ -1,3 +1,10 @@
+##### Date: Mon 5th Oct, 14:00 - 15:00
+
+##### Purpose: 
+Discuss plans and agenda for market research meeting with school kinds, organised by Jamie for Thursday 2:50 to 3:50
+
+##### Notes: 
+
 5 5 6 if split into three 
 
 4 4 4 4 with us patrolling around
@@ -17,3 +24,6 @@
 - It's up to them whether to make sketches, etc.
 - They present the ideas to the class for comments.
 - Any extra time: they ask us qs
+
+##### Decisions:
+Time and date agreed for Thursday (2:50-3:50), agenda agreed and rehearsal organised for Wednesday 13:00 (study room in Queens Building Library, booked by Alex and Matt). Colourful dot stickers, pens, and paper need purchasing.
