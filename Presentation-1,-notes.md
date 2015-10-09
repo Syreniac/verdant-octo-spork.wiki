@@ -1,11 +1,11 @@
 insert notes from previous slides here v
 
-slides 6...
+slides 5...
 _____________________________________________________________________________________________________________
 
-slides 7...
+slides 6...
 _____________________________________________________________________________________________________________
-##### Slide 8 (I think) - Bee Concept (post focus group)
+##### Slide 7 - Bee Concept (post focus group)
 Two lists below describe Bee concept and connection to research findings (two lists, findings from class and from teacher). This only represents the information that I think is important to include/mention, and not the order or way it is to be presented.
 
 ##### Progression from previous/other concepts & Connection to Research Findings from Class
