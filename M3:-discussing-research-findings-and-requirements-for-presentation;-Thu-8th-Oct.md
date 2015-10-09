@@ -1,4 +1,4 @@
-##### Date: Wednesday 10th October, 16:00 - 18:00
+##### Date: Thursday 8th October, 16:00 - 18:00
 
 ##### Purpose:
 To discuss research findings and requirements for presentation
