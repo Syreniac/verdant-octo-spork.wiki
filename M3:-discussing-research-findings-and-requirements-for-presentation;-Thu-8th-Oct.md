@@ -5,13 +5,38 @@ To discuss research findings and requirements for presentation
 
 ##### Summary of Research Findings:
 ###### Pen Relay Game
-...
+Highest Ranking Interests
+* South Park (4)
+* Xbox (4)
+* Hockey (3)
+* Family Guy (2)
+* Football (2)
+* FPS CoD / cs:go (2)
+* GTA-game (2)
+* Open world games (2)
+* Rugby (2)
+* Antelopes (1)
+* Caramel (1)
+* Phone (1)
+* Shrek (1)
+* Social Media (1)
+* Strategy (1)
+
 ###### Questionnaire
 ...
 ###### Class discussion and group concepts
-...
+* Importance of interactive, non-static, open worlds
+* Connection to cartoons, and perhaps recognized characters
+* Mario concept, as a progression from our original cpu puzzle idea, where a player collects blocks of code and has to figure out what order they go in before handing to the cpu
+* Importance of story based progression
+* "Do we really need to have 'bees' in our game?"
+
 ###### Discussion with teacher
-...
+* Instant results, ‘if the children don’t see the results of what they’re doing very quickly then they will lose interest’ 
+* Forgiving/robust, ‘if it is too difficult, and too easy to make mistakes they will also loose interest’
+* mentioned the use of ‘drag & drop’ coding, and showed us MIT’s popular ‘scratch’. We can use this concept to prevent problems with mistyping, while also providing a library of drag & drop bits of code that can be browsed
+
+Provided use with useful links : https://codecombat.com/ http://codeweek.eu/ https://hourofcode.com/us
 
 ##### Meeting Minutes (recorded by Jamie):
 Alex: let's run through what we learnt. We need to have a finalised concept 
