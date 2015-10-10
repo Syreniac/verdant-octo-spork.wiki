@@ -4,7 +4,7 @@ ________________________________________________________________________________
 
 #####Results from pupil questionnaire
 
-* [Put in the table from the other page on this slide! + Maybe Shrek image for fun]
+* [Put in [the table from here](https://github.com/Syreniac/verdant-octo-spork/wiki/Pupil's-Questionnaire-results) on this slide! + Maybe Shrek image for fun]
 
 * Top result was as expected - young people enjoy more graphical experiences over text based ones. This matches their programming experience with Scratch and other block based programming systems. However, the simple nature of the project and our limited experience makes developing a very graphical impressive game difficult and would probably take more time than we'll have.
 
