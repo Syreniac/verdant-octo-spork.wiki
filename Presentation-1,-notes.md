@@ -1,5 +1,49 @@
 insert notes from previous slides here v
 
+_____________________________________________________________________________________________________________
+
+#####Results from pupil questionnaire
+
+* [Put in the table from the other page on this slide! + Maybe Shrek image for fun]
+
+* Top result was as expected - young people enjoy more graphical experiences over text based ones. This matches their programming experience with Scratch and other block based programming systems. However, the simple nature of the project and our limited experience makes developing a very graphical impressive game difficult and would probably take more time than we'll have.
+
+* Story is more unexpected - often the simple games used as teaching aids tend to be very light on the story. Is it difficult to make a story around code, or is it just not a priority the designers of these games focus on?
+
+* The need for competition, constant interaction and innovation in a game's design are all more obvious categories for a teenage marketbase to rank highly. Short attention spans are grabbed more easily by new experiences, and teenagers enjoy being able to place themselves relative to their friends.
+
+* Cooperation naturally falls below competition, and it would be more difficult to design a game to make it realistically possible to be multiplayer with our level of coding ability.
+
+* The final categories getting ranked so low is contrary to what many people would probably expect people to rate highly in a game - for example, the most popular games often do have a levelling system and elements of replayability whilst sound is probably being underrated here. Potentially badly worded/explained in the questionnaire?
+
+* Naturally there is a problem with directly analysing a userbase because what they say they want and what will actually satisfy them can be disconnected, especially when they are younger. In more traditional software development there is a client with more firmly set opinions, which makes getting their opinions more reliable perhaps?
+
+_____________________________________________________________________________________________________________
+
+#####Notes for teacher's suggestions:
+
+* Bad news first, any product is probably not going to appeal to every teenager. (Most people probably guessed that already!)
+
+* Any product for children to code needs to be **FORGIVING**.
+	- Teenagers lose interest quickly when things don't work and they can't see what is going wrong.
+	- Can't be very syntax dependent (e.g. C)
+	- Should follow natural language where possible (e.g. Python)
+	- Visual aids are good (e.g. Scratch)
+	- Good error finding and highlighting is important.
+	
+* Products also need to be **RESPONSIVE**.
+	- Long delays lose interest.
+	- Long breaks between things happening also lose interest.
+	- Multiple short "sprints" rather than fewer long "marathons" (for want of betters words)
+	- Feeds back into being Forgiving - make sure its possible to see whats going wrong rather than just breaking!
+	
+* Products also need to have **DEPTH**.
+	- Very different skill levels amongst teenagers. Some will be able to write code already, others will have a very simplistic understanding.
+	- Variations in challenges are also important so that it avoids feeling like a test.
+	
+* These are more aspirational goals than hard requirements, but they will be good to keep in mind as the projects go on, and more importantly help select and refine ideas.
+_____________________________________________________________________________________________________________
+
 slides 5...
 _____________________________________________________________________________________________________________
 
