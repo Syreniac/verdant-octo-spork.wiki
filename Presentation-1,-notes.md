@@ -79,10 +79,10 @@ Jamie's proposed structure to respond to Ian's comments are transcribed [here](h
 Sarah's proposed structure to respond to Ian's comments are [here](https://docs.google.com/a/my.bristol.ac.uk/presentation/d/13BgackY2E6Cvw-rN8Q4HLeW8sLtvltTpBRojk5XtmhM/edit?usp=sharing).
 
 And finally, a transcript of Ian's requirements from slide 45, brought to our attention by Tony:
->Your concept (what is the program like to use)
->What kind of teenagers are you targeting?
->Where is the fun to draw teenagers in?
->Where is the educational content?
->What are the possible technical or team challenges?
+>* Your concept (what is the program like to use)
+>* What kind of teenagers are you targeting?
+>* Where is the fun to draw teenagers in?
+>* Where is the educational content?
+>* What are the possible technical or team challenges?
 
-- This section by Jamie Birch
+_This section by Jamie Birch._
