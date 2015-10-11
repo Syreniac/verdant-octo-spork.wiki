@@ -3,7 +3,7 @@
 ##### Purpose: 
 Discuss plans and agenda for market research meeting with school kinds, organised by Jamie for Thursday 2:50 to 3:50
 
-##### Notes: 
+##### Notes (by Jamie): 
 
 5 5 6 if split into three 
 
