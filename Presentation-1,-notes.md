@@ -63,3 +63,26 @@ Two lists below describe Bee concept and connection to research findings (two li
 * Forgiving/robust, ‘if it is too difficult, and too easy to make mistakes they will also loose interest’ (bee concept, linked to the idea of story based progression the idea is that it will start very simply, with one bee deciding where to start a colony, and slowly the complexity of the challenge will evolve. The teach also mentioned the use of ‘drag & drop’ coding, and showed us MIT’s popular ‘scratch’. We can use this concept to prevent problems with mistyping, while also providing a library of drag & drop bits of code that can be browsed)
 
 Alex Lorimer
+
+_____________________________________________________________________________________________________________
+
+#####Resources
+
+Please find Alex's photos of the students' handiwork during our focus group at [Presentation_assets/Focusgroup](https://github.com/Syreniac/verdant-octo-spork/tree/master/Presentation_assets/Focusgroup).
+
+Also, please enjoy this link to our [our first Powerpoint presentation's collaborative Google Doc](https://docs.google.com/presentation/d/1F_W7w_3uxcfC0Q5R4Uskz6RWMkGRkfOF53MTf_boEWQ/edit#slide=id.gcb153353a_2_75).
+
+Alex's proposed structure to respond to Ian's comments are transcribed [here](http://pastebin.com/bYKK0jxc).
+
+Jamie's proposed structure to respond to Ian's comments are transcribed [here](http://pastebin.com/tu2LQcXF); but inappropriate given that this first presentation won't be about choosing an idea.
+
+Sarah's proposed structure to respond to Ian's comments are [here](https://docs.google.com/a/my.bristol.ac.uk/presentation/d/13BgackY2E6Cvw-rN8Q4HLeW8sLtvltTpBRojk5XtmhM/edit?usp=sharing).
+
+And finally, a transcript of Ian's requirements from slide 45, brought to our attention by Tony:
+>Your concept (what is the program like to use)
+>What kind of teenagers are you targeting?
+>Where is the fun to draw teenagers in?
+>Where is the educational content?
+>What are the possible technical or team challenges?
+
+- This section by Jamie Birch
