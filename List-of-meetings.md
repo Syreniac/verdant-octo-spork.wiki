@@ -6,4 +6,4 @@ This page will link to all our meetings notes.
 
 [Meeting 2, Wednesday 7th October](https://github.com/Syreniac/verdant-octo-spork/wiki/M2:-focus-group-rehearsal-and-questionnaire;-Wed-7th-Oct)
 
-[Meeting 3, Thursday 8th October](https://github.com/Syreniac/verdant-octo-spork/wiki/M3:-discussing-research-findings-and-requirements-for-presentation;-Wed-10th-Oct)
+[Meeting 3, Thursday 8th October](https://github.com/Syreniac/verdant-octo-spork/wiki/M3:-discussing-research-findings-and-requirements-for-presentation;-Thu-8th-Oct)
