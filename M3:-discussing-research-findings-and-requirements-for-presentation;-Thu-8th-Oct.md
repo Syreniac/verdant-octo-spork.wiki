@@ -23,7 +23,7 @@ Highest Ranking Interests
 * Strategy (1)
 
 ###### Questionnaire
-...
+...[here](https://github.com/Syreniac/verdant-octo-spork/wiki/Pupil's-Questionnaire-results)
 ###### Class discussion and group concepts
 * Importance of interactive, non-static, open worlds
 * Connection to cartoons, and perhaps recognized characters
