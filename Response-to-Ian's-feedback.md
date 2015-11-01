@@ -1,10 +1,8 @@
 Ian made some good points in the feedback he gave, though we actually coincidentally fixed many of the issues that he raised in the sprint on Friday.
 
-1. I've rearranged the files into a more horizontal inheritance pattern:
+1. I've rearranged the files into a more horizontal inheritance pattern, though this has little effect on the project at the moment:
 
-`main <- init <- game <- UI <- AI <- world_generation <- game_objects <- generic`
-
-    Though, this has little effect on the project at the moment.
+    `main <- init <- game <- UI <- AI <- world_generation <- game_objects <- generic`
 
 2. I think we spent a fair bit of time fixing the various bugs with SDL and windows on Friday. Most of these should be fixed with the internal version of SDL2 that is bundled into Prototype at the moment (I know I've fixed the winapifamily.h bit for both the 64x and 32x versions). Also, now that the project will build both versions flexibly people should be able to work out what versions they will need to build and compile fairly quickly. As far as I know, there shouldn't be any differences in the actual program itself so so people can develop fairly safely at home and in the labs.
 
