@@ -2,7 +2,7 @@ Ian made some good points in the feedback he gave, though we actually coincident
 
 1. I've rearranged the files into a more horizontal inheritance pattern:
 
-`main <- init <- game <- UI <- AI <- world_generation <- game_objects`
+`main <- init <- game <- UI <- AI <- world_generation <- game_objects <- generic`
 
     Though, this has little effect on the project at the moment.
 
