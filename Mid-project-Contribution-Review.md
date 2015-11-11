@@ -11,6 +11,19 @@ Alex
 
 
 Jamie
+- Organised focus group at school to tailor product to target market
+
+- Equal contribution to Powerpoint for first and second presentation
+
+- Extensive recording of meeting notes in this wiki
+
+- Creation of original art asset bee.png, and redrawing of existing bmps to reduce fringing in compensation for Matthew's script for 1-bit alpha channel implementation
+
+- Produced a CMakeList for Mac OS allowing Mac OS building and development in an IDE and specified it to use only absolute paths for cross-platform compatibility. Perfectly utilises all desired libraries
+
+- 2-3 days work on makefiles and libraries such as SDL_TTF and SDL_Image, allowing proper cleaning of built files, automatic moving of assets into bin folders (and with it, a more streamlined reorganisation of the repository's file structure), Windows 7 compatibility (due to backslash-based directories), linking of aforementioned libraries on Mac OS and Windows (port to lab machines aborted after hours of unresolved issues on Wed 11th Nov trying to integrate on Alex's Ubuntu system and lack of install permissions on lab machines)
+
+- Fully integrated SDL_Image into game.c, making wrapper functions to error-check whether all files used by our project were loading correctly. Also set up debugging messages reporting absolute and relative directories. This feature aborted after time sink involved in setting up on all development platforms
 
 Matt
 
