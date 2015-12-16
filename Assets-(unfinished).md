@@ -1,0 +1,1 @@
+![Bee splash screen](http://i.imgur.com/BRFnfsa.jpg)
