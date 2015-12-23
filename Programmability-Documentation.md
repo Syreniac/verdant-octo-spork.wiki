@@ -16,16 +16,26 @@ This is my quick documentation of how to program bees
 
 Valid block functions (basically anything that doesn't need extra arguments):
 
-`    IfWorkerIdle
+`   IfWorkerIdle
+
      WorkerReturnToHive
+
      IfWorkerHasCargo
+
      IfWorkerReturning
+
      IfWorkerOutOfBounds
+
      SetWorkerHeadingRandomly
+
      RememberCurrentLocation
+
      GoToRememberedLocation
+
      ForgetRememberedLocation
+
      IfNodeFound
+
      HeadToFoundNode`
     
 
