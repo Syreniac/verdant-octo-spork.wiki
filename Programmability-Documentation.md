@@ -15,17 +15,17 @@ This is my quick documentation of how to program bees
 6. If your code is broken but still running, pressing the purple button will destroy the currently loaded script and call all the workers back to the hive where they will buzz around waiting for you to compile a new AI. (This won't help if you do something like make an infinite loop, or any number of things that will segfault the whole system, just be careful)
 
 Valid block functions (basically anything that doesn't need extra arguments):
-`     IfWorkerIdle
-      WorkerReturnToHive
-      IfWorkerHasCargo
-      IfWorkerReturning
-      IfWorkerOutOfBounds
-      SetWorkerHeadingRandomly
-      RememberCurrentLocation
-      GoToRememberedLocation
-      ForgetRememberedLocation
-      IfNodeFound
-      HeadToFoundNode`
+`    IfWorkerIdle
+     WorkerReturnToHive
+     IfWorkerHasCargo
+     IfWorkerReturning
+     IfWorkerOutOfBounds
+     SetWorkerHeadingRandomly
+     RememberCurrentLocation
+     GoToRememberedLocation
+     ForgetRememberedLocation
+     IfNodeFound
+     HeadToFoundNode`
     
 
 
