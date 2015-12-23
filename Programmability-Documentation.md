@@ -16,7 +16,7 @@ This is my quick documentation of how to program bees
 
 Valid block functions (basically anything that doesn't need extra arguments):
 
-`    IfWorkerIdle
+    `IfWorkerIdle
 
      WorkerReturnToHive
 
